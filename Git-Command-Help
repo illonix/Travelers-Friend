@@ -1,0 +1,109 @@
+# 🧭 Travel Website — GitHub Setup Guide for Group Members
+
+Welcome to the project!  
+Follow these steps carefully to set up the repository, make edits, and safely submit your changes.
+
+---
+
+## 📦 Step 1: Clone the Repository
+
+1. Go to the GitHub repo:  
+   👉 [https://github.com/ChrisVul3/travel-website](https://github.com/ChrisVul3/travel-website)
+
+2. Click **Code → HTTPS** and copy the link.
+
+3. Open your terminal and run:
+   
+   cd ~/Desktop (or Documents, wherever you want to save it at)
+   git clone [website copied in step 2]
+   cd travel-website
+### This downloads the project to your computer
+
+
+🧰 Step 2: Open in VS Code
+
+Run this in the terminal to open the folder in VS Code:
+
+  code .
+
+
+🌿 Step 3: Create Your Own Branch
+Before making any changes, create a branch so we don’t overwrite each other’s work.
+
+Replace yourname-feature with your name and task:
+
+  git checkout -b yourname-feature
+
+  ✅ Example:
+  git checkout -b alex-add-login-page
+
+This creates and switches you to your own branch.
+
+
+✏️ Step 4: Make Your Changes
+
+Edit the necessary files (HTML, CSS, JS, etc.) and save your work when done.
+
+
+💾 Step 5: Add and Commit Your Changes
+
+After saving your edits:
+Check what changed:
+
+  git status
+
+Add your changes:
+
+  git add .
+
+Commit with a short message:
+
+  git commit -m "added login page and updated navbar"
+
+
+Step 6: Push Your Branch to GitHub
+
+Send your branch to GitHub:
+
+  git push origin yourname-feature
+
+✅ Example:
+
+  git push origin alex-add-login-page
+
+
+🔁 Step 7: Create a Pull Request (PR)
+
+Go to the GitHub repository page.
+
+You’ll see a banner: “Compare & Pull Request.” Click it.
+
+Add a short description of your changes.
+
+Click Create Pull Request.
+
+After review, Chris (or whoever manages the repo) will merge your branch into main.
+
+
+🧹 Step 8: After Merge (Optional Cleanup)
+
+Once your pull request is merged:
+
+  git checkout main
+  git pull origin main
+  git branch -d yourname-feature
+
+✅ This updates your local files and deletes your old branch.
+
+
+⚠️ Notes
+
+Never edit directly on main. Always make a new branch first.
+Pull before starting work to make sure you have the latest version:
+
+  git checkout main
+  git pull origin main
+
+Use short, clear commit messages — one sentence max.
+Ask if you’re unsure about any Git command before running it.
+
